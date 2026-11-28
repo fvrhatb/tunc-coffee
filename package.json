@@ -10,8 +10,9 @@
     "build:client": "tsc -p client/tsconfig.json && vite build --config client/vite.config.mts",
     "build:server": "tsc -p server/tsconfig.json",
     "start": "node app.js",
+    "setup": "npm run build && node scripts/setup.cjs",
     "db:init": "node server/dist/server/init.js",
-    "test": "npm run build:server && node --test server/tests/catalog.test.cjs server/tests/webp.test.cjs server/tests/database.test.cjs server/tests/loyalty-code.test.cjs server/tests/user-roles.test.cjs server/tests/users-pagination.test.cjs server/tests/user-details.test.cjs server/tests/demo.test.cjs && tsx --test client/tests/output.test.ts client/src/menu/menu.test.mjs"
+    "test": "npm run build:server && node --test server/tests/catalog.test.cjs server/tests/webp.test.cjs server/tests/database.test.cjs server/tests/loyalty-code.test.cjs server/tests/user-roles.test.cjs server/tests/users-pagination.test.cjs server/tests/user-details.test.cjs server/tests/demo.test.cjs server/tests/setup.test.cjs && tsx --test client/tests/output.test.ts client/src/menu/menu.test.mjs"
   },
   "dependencies": {
     "bcryptjs": "^3.0.2",

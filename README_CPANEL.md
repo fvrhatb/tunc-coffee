@@ -31,7 +31,7 @@ scripts/package_cpanel.py     Derlenmiş dosyaları kurulum ZIP'ine alır
 
 ## 2. Paketi hazırlama
 
-Teslim edilen **butik-qr-cpanel.zip** derlenmiştir. Kaynak kodu değiştirdiğinizde proje kökünde aşağıdaki komutlarla yeniden üretin. Paket aracı Python 3 standart kütüphanesini kullanır. Vite, Tailwind, fontlar ve React yerel derleme bağımlılıklarıdır.
+Proje kökünde aşağıdaki komutlarla derlenmiş cPanel ZIP paketini oluşturun. Paket aracı Python 3 standart kütüphanesini kullanır. Vite, Tailwind, fontlar ve React yerel derleme bağımlılıklarıdır.
 
 ```sh
 npm ci
