@@ -1,0 +1,13 @@
+node_modules/
+client/dist/
+server/dist/
+.env
+.env.*
+!.env.example
+uploads/
+var/
+*.log
+private/
+deploy/
+demo-deploy/
+*.zip

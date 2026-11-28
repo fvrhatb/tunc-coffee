@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Tunç Coffee">
+  <defs>
+    <linearGradient id="tile" x2=".86" y2="1">
+      <stop stop-color="#a8223e"/>
+      <stop offset="1" stop-color="#68122b"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#tile)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" fill="none" stroke="#ffd2c6" stroke-opacity=".35" stroke-width="1.5"/>
+  <path d="M19 18h22M30 18v15" fill="none" stroke="#fff5ec" stroke-linecap="round" stroke-width="6"/>
+  <path d="M16 29v3a14 14 0 0 0 28 0v-3h4a5 5 0 0 1 0 10h-6" fill="none" stroke="#fff5ec" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M25 50h10" fill="none" stroke="#ffbcaa" stroke-linecap="round" stroke-width="3"/>
+</svg>
